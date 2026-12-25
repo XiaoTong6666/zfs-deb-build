@@ -1,23 +1,23 @@
 Architectures: amd64
 Codename: nightly
 Components: main
-Date: Thu, 24 Dec 2026 21:04:55 +0000
+Date: Fri, 25 Dec 2026 21:07:56 +0000
 Label: XiaoTong6666 ZFS Repo
 Origin: XiaoTong6666 ZFS
 Suite: nightly
 MD5Sum:
- aecab2c227d99570726a28133eef38cb              163 Release
- 45da8633c606f9c15a22e1d50b0883ee           569514 main/binary-amd64/Packages
- 5d492e2a78997974dde9672e9b06634c           144423 main/binary-amd64/Packages.gz
+ 5ec5d47d30d292967a584d7ccaac86c7              163 Release
+ 6d749f8528198774fc0a5189123aebdd           569492 main/binary-amd64/Packages
+ f9d0af8c1b4d3ab30f5c66c60c595600           144361 main/binary-amd64/Packages.gz
 SHA1:
- 2e865d3f072c1f7d330dedfb76fe1becbb18b2be              163 Release
- aba1a8298b48f9f96655f3e2ac5db07c95197f98           569514 main/binary-amd64/Packages
- 67ad901969d85db102e3e9eccd51d4117c8a7852           144423 main/binary-amd64/Packages.gz
+ 555c383dcf62efdc46a92a1e027d5352b5ef7cfb              163 Release
+ fdbf9e346cc097b69cdcc43a5f2eea3253ddfc0a           569492 main/binary-amd64/Packages
+ 896b99629073eb2e3be2cdf2ca6e347ded09040f           144361 main/binary-amd64/Packages.gz
 SHA256:
- 1d9468e0aa7986e954d4e2bbe52272dcd46bdeeb43829e2a449ba64a578e1216              163 Release
- a10d812a62ab660105cc06a324517b3d130a550319a77126573bedc6bfe74066           569514 main/binary-amd64/Packages
- 27634193f59bf20b935be378772380d7821e157b3c627e2e34e12b5baf0c9c34           144423 main/binary-amd64/Packages.gz
+ bd893280858e74f627eafe1995273ab7d081bea62b8d4864011a6d841f15aa8b              163 Release
+ c0d9b99358b7cb77d6d78098734da1cb4edfcdf0ed395ce85837378bb8d64c18           569492 main/binary-amd64/Packages
+ 8d2308219a394520be8d50f9eeb30ed7f1aa227ee3e291cf45ce539c71bbfabb           144361 main/binary-amd64/Packages.gz
 SHA512:
- 494c7935f4843ef38f3c941599958a2c80dbaa26a9f10d6313cfb5fdfe19455c06af90892b6bbdb615c641848ccd4194f0717b812a5ebf19c42e596758e559d7              163 Release
- b2907e529972f1cae38bbac3e1e6b74adf8482fb893a12f8fe8edfab43acc24031396b6ba93ee482ecaf9482023bb26e7519664ba3806246437e6080e7b49d90           569514 main/binary-amd64/Packages
- b5c2b937af1dcd8ce499c49e6274bb93e0a83f7a0de4f0e936d6432c726d94fd8b879537a548a2a495d202139d1effb1e1acd126e7151bfadc9a96a656cd0405           144423 main/binary-amd64/Packages.gz
+ 175b870c2f0ccaed6132a1472ae338f1f56d1ba26ac8bf8dce9c93ef76b865ff8f7ee314937867ccd6d5451aa94742f7bdb550b293789fe60bafeeeb66de358d              163 Release
+ e04b6d6ea0af88ee1f430908a8d5b49097283e9fc25b47e7dd294803a41542e09de2b44b5076eec31294d543ce738339761f36b55b96feef0bfc090c36231096           569492 main/binary-amd64/Packages
+ 76dd17a95fa47cfb3ef3478fc9e9f2ff26f51b5f47472d190055c328d970e606226bb59a9e68f8ad4628abf349fbbe0be8436e3176abca599844388d4a33e8ec           144361 main/binary-amd64/Packages.gz
