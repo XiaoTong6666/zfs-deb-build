@@ -1450,6 +1450,28 @@ Description: Solaris name-value library for Linux
  .
  (Converted from a rpm package by alien version 8.95.9-1.)
 
+Package: libnvpair3
+Architecture: amd64
+Version: 2.4.99-1.2042.ge549f8c39
+Priority: extra
+Section: alien
+Maintainer: root <root@runnervmee2he>
+Installed-Size: 187
+Depends: libc6 (>= 2.38), libtirpc3t64 (>= 1.0.2)
+Filename: dists/nightly/main/binary-amd64/libnvpair3_2.4.99-1.2042.ge549f8c39_amd64.deb
+Size: 51252
+MD5sum: 86c06daad1ff641aed1e120bceb289af
+SHA1: 073117ffb9c9ec34144ae8a1d2c44f4295ba47f9
+SHA256: 7723aed7163a3db7869ce2a306b59ac0185ff3893fe93a14f0be6c6e25a9861f
+SHA512: 15e353a3c6ea9184c6178d6cc0626ae14d283bb641c7ee0e3f581e8aa3a1ef018fa6b5c51f3a3f76f4e2a48187fc320ea14d6fdaf70dd80cac5e1db8226f9e2b
+Description: Solaris name-value library for Linux
+ This package contains routines for packing and unpacking name-value
+ pairs.  This functionality is used to portably transport data across
+ process boundaries, between kernel and user space, and can be used
+ to write self describing data structures on disk.
+ .
+ (Converted from a rpm package by alien version 8.95.9-1.)
+
 Package: libzfs7-devel
 Architecture: amd64
 Version: 2.4.99-1.1181.gf239ea947
@@ -2704,6 +2726,25 @@ Description: Development headers
  .
  (Converted from a rpm package by alien version 8.95.9-1.)
 
+Package: libzfs7-devel
+Architecture: amd64
+Version: 2.4.99-1.2042.ge549f8c39
+Priority: extra
+Section: alien
+Maintainer: root <root@runnervmee2he>
+Installed-Size: 2896
+Filename: dists/nightly/main/binary-amd64/libzfs7-devel_2.4.99-1.2042.ge549f8c39_amd64.deb
+Size: 340716
+MD5sum: a22fed56784a5e80b55b260b63257072
+SHA1: 80313b003db2fef0c6362029c00acdf576d75489
+SHA256: cea79e85019c805c45f120f334d0f7028162ce439cea32282263c1c9397ae770
+SHA512: 8a990a40bc1fae50274e4116ca397beafeb23846ce664807b84daacab7341b42d0d96f37b31e8f6c4edba42ef7dc077986e87248948eead9e5ac185c983b7490
+Description: Development headers
+ This package contains the header files needed for building additional
+ applications against the ZFS libraries.
+ .
+ (Converted from a rpm package by alien version 8.95.9-1.)
+
 Package: libzfs7
 Architecture: amd64
 Version: 2.4.99-1.1181.gf239ea947
@@ -3887,6 +3928,24 @@ MD5sum: c89264a6eaf0524fee60b3dce15cd14f
 SHA1: ccb15e93786c240235641637a41d71396667f33e
 SHA256: 0243d80c4748625489c29092c763c80481cb9e4f906c433573aad860f75f09dd
 SHA512: 059ef3543e424b766fa4046b24da2663e3ec889decc3d0f5d7bdc76f2537368122cfb8f8935c7df5fa44f2c83217aa1883b27c0a7a16a43fccb8931ff4af323b
+Description: Native ZFS filesystem library for Linux
+ This package provides support for managing ZFS filesystems
+ .
+ (Converted from a rpm package by alien version 8.95.9-1.)
+
+Package: libzfs7
+Architecture: amd64
+Version: 2.4.99-1.2042.ge549f8c39
+Priority: extra
+Section: alien
+Maintainer: root <root@runnervmee2he>
+Installed-Size: 785
+Filename: dists/nightly/main/binary-amd64/libzfs7_2.4.99-1.2042.ge549f8c39_amd64.deb
+Size: 268750
+MD5sum: e6d765dc2330d09e833e8151caa53156
+SHA1: 71dc9e635b01a711e1c0737c523137ebd58aa6a0
+SHA256: 4a1ded9f292be7870dfc5e9f6d8d07361152a9ef3e01ad2db83ea0381cae2ff7
+SHA512: 3106bff27b95bb50af91157cfc822a90445624ed7d9041921f1213a3090d2f25ed11261ca05234384b5700c4c58a5b175f01a1e8f910d151eadaad7ee634414c
 Description: Native ZFS filesystem library for Linux
  This package provides support for managing ZFS filesystems
  .
@@ -5140,6 +5199,25 @@ MD5sum: c3281fec57f2217ab018bb6ea58d705a
 SHA1: b207be95802c78a8005776f9742310aebd71dad6
 SHA256: e96d49922237f402366e796f31b42db0c23ad258ccf8644e86e1b30a05faac6a
 SHA512: 6912c1955a44bd873f18de44497b462edf4d5eb0eea00da577a7909ef7fa4a87c17f7cf44e2819c0f902c38ff077609e9274eda9307cfbd6e7ddcae2593e111b
+Description: Native ZFS pool library for Linux
+ This package contains the zpool library, which provides support
+ for managing zpools
+ .
+ (Converted from a rpm package by alien version 8.95.9-1.)
+
+Package: libzpool7
+Architecture: amd64
+Version: 2.4.99-1.2042.ge549f8c39
+Priority: extra
+Section: alien
+Maintainer: root <root@runnervmee2he>
+Installed-Size: 4971
+Filename: dists/nightly/main/binary-amd64/libzpool7_2.4.99-1.2042.ge549f8c39_amd64.deb
+Size: 1661402
+MD5sum: 4505f50feef988902296a9e8dcb182a5
+SHA1: f74c43b27a708fe8a8be70fb293a306b55308c1e
+SHA256: 5e6e3f674524ec6f235e362d33886fd89fdccb30a13d47a5bceb6d49de8e27a2
+SHA512: 98544e6236677419cf552728d41b36e4d1edead3f49b940ef76d898beefaeee08354f260859af6283bac0219d1979f1d53c519769000ae45a8b59246bb9b9560
 Description: Native ZFS pool library for Linux
  This package contains the zpool library, which provides support
  for managing zpools
@@ -6400,6 +6478,25 @@ Description: PAM module for encrypted ZFS datasets
  .
  (Converted from a rpm package by alien version 8.95.9-1.)
 
+Package: pam-zfs-key
+Architecture: amd64
+Version: 2.4.99-1.2042.ge549f8c39
+Priority: extra
+Section: alien
+Maintainer: root <root@runnervmee2he>
+Installed-Size: 45
+Filename: dists/nightly/main/binary-amd64/pam-zfs-key_2.4.99-1.2042.ge549f8c39_amd64.deb
+Size: 12150
+MD5sum: db61d81978b140cb1d761fb0b0f9a2d7
+SHA1: 93c58355e3122b7f4f6f68ef06d68dd712491481
+SHA256: 654a22c9cc8fe1bb3a4810264eea42084848b74ca86868d743acf4cd15e68d46
+SHA512: d5270465c4d53c21bca4791af63fc9d7be777f723ed767e2de9af7520b8e9e77f53c64a5d23cd38d74589f260941d23616be817f8e3e972bbc8cc28a73b0ba51
+Description: PAM module for encrypted ZFS datasets
+ This package contains the pam_zfs_key PAM module, which provides
+ support for unlocking datasets on user login.
+ .
+ (Converted from a rpm package by alien version 8.95.9-1.)
+
 Package: python3-pyzfs
 Architecture: amd64
 Version: 2.4.99-1.1181.gf239ea947
@@ -7588,6 +7685,24 @@ Description: Python %{python_version} wrapper for libzfs_core
  .
  (Converted from a rpm package by alien version 8.95.9-1.)
 
+Package: python3-pyzfs
+Architecture: amd64
+Version: 2.4.99-1.2042.ge549f8c39
+Priority: extra
+Section: alien
+Maintainer: root <root@runnervmee2he>
+Installed-Size: 895
+Filename: dists/nightly/main/binary-amd64/python3-pyzfs_2.4.99-1.2042.ge549f8c39_amd64.deb
+Size: 139338
+MD5sum: 939efdded2766b898906ace818315438
+SHA1: 45109b327dcb0d83bf1ae1489e336ef40340ce35
+SHA256: 20077f99cbdfb1cae1b16422fb137e2e15aa3b25f0dfffa3d933dd215d0bd717
+SHA512: cc04782e0046a2f6282f4be0ce4a60d5bfc8bb566829cad61b8d389f5eeeef958073785980a4cbdac9aa25b4f838f20370d5db7f46567b147019504ee3a3681a
+Description: Python %{python_version} wrapper for libzfs_core
+ This package provides a python wrapper for the libzfs_core C library.
+ .
+ (Converted from a rpm package by alien version 8.95.9-1.)
+
 Package: zfs-dkms
 Architecture: amd64
 Version: 2.4.99-1.1181.gf239ea947
@@ -8771,6 +8886,24 @@ MD5sum: a051f3d03c81e507b9bce7dd6a78a29f
 SHA1: b0a167c77941432121b4be16053c5f2415b5f9c5
 SHA256: cf37fb956e67f7d70ca752f4bd2eda171da90af0e5a5180dd575a5c4f685f182
 SHA512: 6b99eac85258335560cdbb0735980a00872b039e7af1930f39cdff3b3ae08654947ab116183eb00d87170a90a8e4381012f416fa97217d130d09ed58f2b32655
+Description: Kernel module(s) (dkms)
+ This package contains the dkms ZFS kernel modules.
+ .
+ (Converted from a rpm package by alien version 8.95.9-1.)
+
+Package: zfs-dkms
+Architecture: amd64
+Version: 2.4.99-1.2042.ge549f8c39
+Priority: extra
+Section: alien
+Maintainer: root <root@runnervmee2he>
+Installed-Size: 68678
+Filename: dists/nightly/main/binary-amd64/zfs-dkms_2.4.99-1.2042.ge549f8c39_amd64.deb
+Size: 34641014
+MD5sum: 91606c19472da5369cd875260741e23c
+SHA1: 2ccd55d9ef9290f38d48f368f870876777d3e558
+SHA256: 6be54a61c436f6f2a54300a345a1a8197c5e9e8200f1b7d523b2a22fedc3e558
+SHA512: 97e06a44d0d93c9597169a39707ab0a9d7aec2edcf35c1ae0e21d5148e0ab263dd908b8c0186b52cab32456d43f373ff40d26e0814ff38601af0208cfa9e4b90
 Description: Kernel module(s) (dkms)
  This package contains the dkms ZFS kernel modules.
  .
@@ -10024,6 +10157,25 @@ MD5sum: a6a2c99241c3ee386ad33f68635a14ad
 SHA1: 7d11471557690c2a943e88b006b6be1f2a8819ee
 SHA256: 8bcf5ddee97036361fe5834f0b212f160783feae7fa7a2051d2ab278ea392899
 SHA512: 404c6ce02290f125b236ccda46ce14825241cf21af44b560dae61881f01422e87b8f25797b2b59de57d689a943ad6faa338189965540295ac28cb16b638966d5
+Description: Dracut module
+ This package contains a dracut module used to construct an initramfs
+ image which is ZFS aware.
+ .
+ (Converted from a rpm package by alien version 8.95.9-1.)
+
+Package: zfs-dracut
+Architecture: amd64
+Version: 2.4.99-1.2042.ge549f8c39
+Priority: extra
+Section: alien
+Maintainer: root <root@runnervmee2he>
+Installed-Size: 48
+Filename: dists/nightly/main/binary-amd64/zfs-dracut_2.4.99-1.2042.ge549f8c39_amd64.deb
+Size: 10164
+MD5sum: 016c4af1715d03784d7bbbd48956e1b7
+SHA1: 66147417ad86a8c87a80f1faab90e7e3bd1bfe4c
+SHA256: 9522fb22d246b69f9b7445ddc7fb306e0f0c9133102d650be348e5496941b363
+SHA512: 366fd4bb7f679c070f4979c1076ac28fa6e612f5762c586566ca0d1f36d13fa942e1d058f994a39d587a86f17a97974196cac97602edab4a651914b1c5930a36
 Description: Dracut module
  This package contains a dracut module used to construct an initramfs
  image which is ZFS aware.
@@ -11284,6 +11436,25 @@ Description: Initramfs module
  .
  (Converted from a rpm package by alien version 8.95.9-1.)
 
+Package: zfs-initramfs
+Architecture: amd64
+Version: 2.4.99-1.2042.ge549f8c39
+Priority: extra
+Section: alien
+Maintainer: root <root@runnervmee2he>
+Installed-Size: 55
+Filename: dists/nightly/main/binary-amd64/zfs-initramfs_2.4.99-1.2042.ge549f8c39_amd64.deb
+Size: 14542
+MD5sum: 5c49532663d108d2a524fadd58f5dbbb
+SHA1: 02700be9bbcac93160587b0744163693165073a0
+SHA256: 8b044e9bd2638309e3bfb3a27ed3603522a90bce84e16b15b49f0face1d023ec
+SHA512: 226add7653eb1008c06cf55ee170b29c32f819af4980d99f985f1593413a15235456ea034608f00e0caf7134ff012cacbe3e1f9867fa368e30947069a08ac7a9
+Description: Initramfs module
+ This package contains a initramfs module used to construct an initramfs
+ image which is ZFS aware.
+ .
+ (Converted from a rpm package by alien version 8.95.9-1.)
+
 Package: zfs-test
 Architecture: amd64
 Version: 2.4.99-1.1181.gf239ea947
@@ -12538,6 +12709,25 @@ Description: Test infrastructure
  .
  (Converted from a rpm package by alien version 8.95.9-1.)
 
+Package: zfs-test
+Architecture: amd64
+Version: 2.4.99-1.2042.ge549f8c39
+Priority: extra
+Section: alien
+Maintainer: root <root@runnervmee2he>
+Installed-Size: 39657
+Filename: dists/nightly/main/binary-amd64/zfs-test_2.4.99-1.2042.ge549f8c39_amd64.deb
+Size: 30593844
+MD5sum: 8cf7b217a8593e7c4a9e86a8fa47059e
+SHA1: 2ecee3de15ed990b5e3cf13d5533cc06ea4ba523
+SHA256: b4f0253d2f07c1275692e32ebe520574ffe40cfb44a3f1501ac7773b2c26bf6a
+SHA512: 7135801b29adf06a574c2d205aab5b059ea48f560bcfb993c536203549140fad7a66dafc5fa2cd93d8c281a7dd94e258d722f03d9a460085538501af31a08b0b
+Description: Test infrastructure
+ This package contains test infrastructure and support scripts for
+ validating the file system.
+ .
+ (Converted from a rpm package by alien version 8.95.9-1.)
+
 Package: zfs
 Architecture: amd64
 Version: 2.4.99-1.1181.gf239ea947
@@ -13725,3 +13915,22 @@ Description: Commands to control the kernel modules and libraries
  This package contains the core ZFS command line utilities.
  .
  (Converted from a rpm package by alien version 8.95.9-1.)
+
+Package: zfs
+Architecture: amd64
+Version: 2.4.99-1.2042.ge549f8c39
+Priority: extra
+Section: alien
+Maintainer: root <root@runnervmee2he>
+Installed-Size: 2636
+Filename: dists/nightly/main/binary-amd64/zfs_2.4.99-1.2042.ge549f8c39_amd64.deb
+Size: 840204
+MD5sum: df1783b6914f4b26d1363959812f92d2
+SHA1: f2f504eeedba6ba3295777867a0db03341b4d679
+SHA256: 90e9b44b8650c1feabac96141280b2a7f6dfd04c501cec31d9426f2fc2b134ac
+SHA512: fee886e7ceea70c947e5a9e1689e4813c9f70938e76bd3a820ca64e11df9c757754e0c270b8add94f56dc93793c635fae179e6b2573327ac3c9c92de8bd277d7
+Description: Commands to control the kernel modules and libraries
+ This package contains the core ZFS command line utilities.
+ .
+ (Converted from a rpm package by alien version 8.95.9-1.)
+
